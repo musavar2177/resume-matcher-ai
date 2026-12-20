@@ -1,0 +1,61 @@
+job_id,title,required_skills,preferred_skills,created_at
+JOB-0001,Machine Learning Engineer,PyTorch|HTML|Communication|C#,Node.js,2025-06-04 02:53:35
+JOB-0002,Data Analyst,Java|NodeJS|Django|JavaScript,React|Django,2025-01-06 02:29:32
+JOB-0003,AI Engineer,Machine Learning|Django|PyTorch|JavaScript,Excel|Communication|PYTHON,2025-03-02 01:23:57
+JOB-0004,AI Engineer,TensorFlow|PostgreSQL|Flask|C++|Data Analysis,PYTHON|JavaScript|CSS|Git,2025-03-29 09:01:59
+JOB-0005,Machine Learning Engineer,JavaScript|Communication|C++|Flask|PyTorch,Git|Data Analysis|Node.js,2025-03-26 00:08:50
+JOB-0006,Machine Learning Engineer,TensorFlow|JavaScript,HTML,2025-02-01 10:49:14
+JOB-0007,Frontend Developer,SQL|TensorFlow|Communication|HTML,C#|PYTHON,2025-02-08 02:49:59
+JOB-0008,Machine Learning Engineer,Git|HTML|Excel|PyTorch,PYTHON|TensorFlow,2025-04-25 22:01:38
+JOB-0009,Backend Developer,Docker|Excel|FastAPI,Communication|Excel,2025-06-13 14:28:27
+JOB-0010,Junior Python Developer,PYTHON|python ,Git,2025-02-21 09:23:09
+JOB-0011,Frontend Developer,Excel|Git|Python,Deep Learning|Communication|Git|PyTorch,2025-05-05 15:30:17
+JOB-0012,Python Developer,React|Django|Docker|MySQL,HTML|Machine Learning|PYTHON|AWS,2025-01-31 16:42:29
+JOB-0013,Backend Developer,Deep Learning|Machine Learning|NodeJS|CSS|Excel,JavaScript|CSS|C#|AWS,2025-05-23 13:37:07
+JOB-0014,Data Analyst,JavaScript|Flask|SQL|TensorFlow,PyTorch|Java|CSS|React,2025-01-24 18:59:36
+JOB-0015,Full Stack Developer,React|JavaScript|Java|python ,HTML|MySQL|C#|Excel,2025-02-18 05:01:24
+JOB-0016,Data Analyst,Data Analysis|FastAPI|CSS,NodeJS|Flask|Node.js,2025-04-10 22:47:29
+JOB-0017,Data Scientist,Communication|HTML|Deep Learning|Python|PYTHON,MySQL|TensorFlow|Machine Learning|React,2025-04-24 06:34:50
+JOB-0018,Data Analyst,python |HTML|Deep Learning|Excel,Communication,2025-02-25 11:41:02
+JOB-0019,Frontend Developer,PostgreSQL|JavaScript,Communication,2025-05-22 06:25:59
+JOB-0020,AI Engineer,SQL|python |MySQL|Data Analysis,PyTorch|NodeJS|SQL|HTML,2025-03-17 00:30:57
+JOB-0021,Backend Developer,C++|Excel|Docker|Java|JavaScript,Java|MySQL|SQL,2025-04-19 07:41:05
+JOB-0022,Python Developer,NodeJS|Excel|TensorFlow|MySQL,TensorFlow|python ,2025-01-08 13:21:08
+JOB-0023,Software Engineer,Django|Deep Learning|TensorFlow,Machine Learning|JavaScript|Excel,2025-01-28 03:25:35
+JOB-0024,Backend Developer,Node.js|MySQL|Excel|FastAPI,C++|HTML|Data Analysis,2025-04-09 12:15:33
+JOB-0025,Junior Python Developer,Deep Learning|C++|Python|SQL|CSS,Docker|Java|PostgreSQL,2025-03-01 17:52:57
+JOB-0026,Python Developer,ReactJS|Git,Django|Flask|Data Analysis|React,2025-04-24 07:24:56
+JOB-0027,Machine Learning Engineer,TensorFlow|Git|FastAPI|Excel|Flask,C++|MySQL,2025-06-09 13:13:08
+JOB-0028,Python Developer,Data Analysis|AWS|Java,NodeJS,2025-03-27 15:23:19
+JOB-0029,Data Analyst,JavaScript|PostgreSQL|AWS|NodeJS,PostgreSQL|TensorFlow|Flask|Excel,2025-06-19 11:37:31
+JOB-0030,Data Analyst,TensorFlow|NodeJS,PyTorch|CSS,2025-04-13 00:54:03
+JOB-0031,Frontend Developer,Node.js|Machine Learning|PyTorch|CSS|SQL,Docker|Flask|C#,2025-04-29 11:09:46
+JOB-0032,Data Scientist,React|ReactJS|PyTorch|HTML|Flask,HTML|AWS,2025-05-15 00:45:04
+JOB-0033,Junior Python Developer,Deep Learning|SQL|PyTorch|Django|FastAPI,ReactJS|HTML|Java,2025-05-12 09:17:17
+JOB-0034,Backend Developer,C++|SQL|Flask|Django|JavaScript,HTML|python |AWS|PYTHON,2025-06-29 10:11:49
+JOB-0035,Frontend Developer,FastAPI|Deep Learning|NodeJS|C++|PyTorch,ReactJS|PyTorch|AWS,2025-01-27 15:44:18
+JOB-0036,Software Engineer,React|python ,Docker|Communication,2025-02-13 19:42:21
+JOB-0037,Data Analyst,Java|PostgreSQL|CSS,AWS,2025-01-20 12:34:23
+JOB-0038,Data Analyst,PyTorch|Node.js|PostgreSQL,Git,2025-04-03 17:04:16
+JOB-0039,Junior Python Developer,CSS|HTML|Git,python |Flask|PYTHON,2025-02-15 02:13:28
+JOB-0040,Python Developer,PostgreSQL|Communication,C++|Node.js,2025-06-12 08:59:21
+JOB-0041,Junior Python Developer,Node.js|FastAPI|C#|HTML|Communication,python |Python|HTML|Data Analysis,2025-01-21 20:03:26
+JOB-0042,Software Engineer,Machine Learning|Git|PyTorch|TensorFlow,Deep Learning|Communication|JavaScript,2025-04-01 21:08:05
+JOB-0043,Frontend Developer,Django|Java|CSS|Node.js,FastAPI|Machine Learning,2025-05-20 12:54:36
+JOB-0044,Junior Python Developer,FastAPI|CSS|Django,HTML,2025-05-11 22:56:13
+JOB-0045,Full Stack Developer,Excel|C#|Git,Communication|MySQL,2025-04-11 01:22:54
+JOB-0046,Data Analyst,MySQL|Docker|Java|Node.js,JavaScript,2025-03-04 20:05:35
+JOB-0047,Frontend Developer,ReactJS|MySQL|React,Machine Learning,2025-03-06 00:09:54
+JOB-0048,Python Developer,ReactJS|Git|SQL|AWS,React,2025-05-10 16:06:31
+JOB-0049,Frontend Developer,HTML|Node.js,MySQL|Docker|TensorFlow|Communication,2025-05-15 00:59:10
+JOB-0050,Machine Learning Engineer,SQL|Excel,React|JavaScript|Deep Learning,2025-03-30 08:21:15
+JOB-0051,Data Scientist,AWS|PyTorch|Deep Learning|Flask,PyTorch|Django|Docker|C++,2025-05-28 22:31:23
+JOB-0052,AI Engineer,TensorFlow|Machine Learning|AWS,SQL,2025-06-28 02:40:12
+JOB-0053,Software Engineer,C++|PyTorch,Communication,2025-02-09 06:07:07
+JOB-0054,Data Scientist,CSS|C#|TensorFlow,Machine Learning|Java,2025-05-20 05:04:47
+JOB-0055,Machine Learning Engineer,Communication|TensorFlow|Machine Learning|Django|python ,Machine Learning,2025-04-10 15:54:29
+JOB-0056,Full Stack Developer,Data Analysis|python |PyTorch|Machine Learning|Docker,Django|HTML|FastAPI|Python,2025-02-19 09:51:23
+JOB-0057,Backend Developer,Data Analysis|PYTHON,python |PostgreSQL,2025-05-17 00:01:48
+JOB-0058,Python Developer,Communication|PYTHON,Deep Learning,2025-02-25 17:56:22
+JOB-0059,Full Stack Developer,Flask|JavaScript|Git|FastAPI|PostgreSQL,SQL|Communication,2025-03-29 02:20:04
+JOB-0060,Machine Learning Engineer,PYTHON|Docker|C#|PyTorch|JavaScript,Git|C#|SQL|Java,2025-04-15 07:48:21
